@@ -8,7 +8,7 @@ I am learning Python with the goal of working in backend development and AI. Thi
 "Learn alone, learn strong, learn like a wolf."
 
 ## 🚀 Current Status
-- Currently working through CS50P (week 6). Problem set solutions are kept in a separate private repository, to respect CS50's academic honesty policy.
+- Currently working through CS50P (week 8, OOP). Problem set solutions are kept in a separate private repository, to respect CS50's academic honesty policy.
 - Main project: [`02-projects/06-mini-library`](02-projects/06-mini-library) (v1-v3, command-line library manager, moving from dicts to OOP).
 - Plan and next steps: see [ROADMAP.md](ROADMAP.md).
 

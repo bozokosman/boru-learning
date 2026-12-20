@@ -8,7 +8,7 @@ Backend geliştirme ve yapay zekâ alanında çalışmak için Python öğreniyo
 "Yalnız öğren, güçlü öğren, kurt gibi öğren."
 
 ## 🚀 Şu Anki Durum
-- Şu an CS50P üzerinde çalışıyorum (6. hafta). Problem seti çözümleri, CS50'nin akademik dürüstlük politikasına saygı için ayrı bir özel repoda tutuluyor.
+- Şu an CS50P üzerinde çalışıyorum (8. hafta, OOP). Problem seti çözümleri, CS50'nin akademik dürüstlük politikasına saygı için ayrı bir özel repoda tutuluyor.
 - Ana proje: [`02-projects/06-mini-library`](02-projects/06-mini-library) (v1-v3, komut satırı kütüphane yöneticisi, sözlüklerden OOP'ye geçiyor).
 - Plan ve sonraki adımlar: bkz. [ROADMAP.tr.md](ROADMAP.tr.md).
 

@@ -59,7 +59,7 @@ bilgisayar mimarisi, işletim sistemleri ve Linux, ağ, veri yapıları ve algor
 
 ## Kontrol Noktaları
 
-- **31 Aralık 2026:** CS50P 5. hafta başladı mı?
+- **31 Aralık 2026:** CS50P 5. hafta başladı mı? Oldu: 17 Aralık 2026'da 0-7. haftalar bitti.
 - **31 Mart 2027:** CS50P sertifikası (CS50'nin kesin son tarihi: 30 Haziran 2027).
 - **31 Mayıs 2027:** Mini Library V9.
 - **31 Ekim 2027:** Mini Library V11 canlıda.

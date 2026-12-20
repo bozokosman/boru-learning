@@ -59,7 +59,7 @@ My notes from Stage 1 (what I misunderstood and how I fixed it) are the raw mate
 
 ## Checkpoints
 
-- **31 Dec 2026:** CS50P week 5 started?
+- **31 Dec 2026:** CS50P week 5 started? Done: weeks 0-7 finished by 17 Dec 2026.
 - **31 Mar 2027:** CS50P certificate (hard deadline from CS50: 30 Jun 2027).
 - **31 May 2027:** Mini Library V9.
 - **31 Oct 2027:** Mini Library V11 deployed.
